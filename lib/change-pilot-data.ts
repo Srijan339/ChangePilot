@@ -7,6 +7,7 @@ export type Rollout = {
   feature: string
   state: string
   applied: string
+  startTime?: string
   expiry: string
   status: RolloutStatus
   tone: "green" | "blue" | "amber" | "red" | "slate"
