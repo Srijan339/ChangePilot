@@ -1,0 +1,32 @@
+# Secrets & local environment config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# SQLite databases & journal/WAL/SHM files
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.sqlite-wal
+*.sqlite-shm
+
+# Python bytecode, virtualenvs, and test/coverage caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+
+# IDE & OS artifacts
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
